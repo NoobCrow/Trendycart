@@ -14,7 +14,7 @@ require('dotenv').config();
 app.use(express.json());
 app.use(cors());
 
-mongoose.connect("mongodb+srv://labibfarhan285:CR7@cluster0.m7lnrxb.mongodb.net/TRANDYCART");
+mongoose.connect(process.env.MONGODB_URI);
 
 cloudinary.config({
     cloud_name: process.env.CLOUDINARY_NAME,
