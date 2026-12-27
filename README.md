@@ -1,5 +1,7 @@
 # Trendycart
 
+**Live demo:** [https://trendycart.vercel.app/](https://trendycart.vercel.app/)
+
 A full-stack fashion e-commerce web app, built as a team project. This is a fork of [Bijoy2406/Trendycart](https://github.com/Bijoy2406/Trendycart).
 
 ## Features
@@ -44,3 +46,7 @@ npm start            # http://localhost:3000
 ```
 
 The frontend calls a deployed backend URL. To use your local backend, replace that URL in `frontend/src`.
+
+---
+
+[My portfolio](https://portfolio-lac-omega-lepimsczrp.vercel.app/) | [GitHub](https://github.com/NoobCrow) | [LinkedIn](https://linkedin.com/in/labibfarhan)
